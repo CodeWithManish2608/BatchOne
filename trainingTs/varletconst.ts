@@ -14,9 +14,23 @@ console.log(a) -> access
 
 // console.log(a)
 
-let isloggedIn = true
-if(isloggedIn)
-{
-    const personName = 'John'
-    console.log(personName)
-}
+// let isloggedIn = true
+// if(isloggedIn)
+// {
+//     const personName = 'John'
+//     console.log(personName)
+// }
+
+
+//hoisting concept
+//var -> undefined - 
+//let -> ReferenceError: Cannot access 'a' before initialization - TDZ temporary dead zone
+//const -> ReferenceError: Cannot access 'a' before initialization - TDZ temporary dead zone
+
+
+
+console.log(a)
+ const a = 'Hello'
+
+ 
+

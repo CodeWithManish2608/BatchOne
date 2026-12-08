@@ -16,12 +16,20 @@ console.log(colors)
 
 //Object
 
+
+
 const users ={
     personName: 'John',
     age: 30,
     isloggedIn: true
 }
-//console.log(users.personName)
+delete users.age;
+users.personName = "Harshad"
+
+
+console.log("age" in users) //false
+console.log("personName" in users) //true
+console.log(users.personName) //undefined
 
 //how to change the value
 // const user2 = 'Ross'
