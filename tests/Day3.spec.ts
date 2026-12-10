@@ -5,14 +5,7 @@ test('TestCase001- Verify Web app access', async({page})=>{
 
     test.setTimeout(60000)
 
-    const baseUrl = 'https://automationpracticehubapp.netlify.app/'
-
-    await page.goto(baseUrl)
-
-    await page.getByPlaceholder('Admin').fill('Admin')
-    await page.getByTestId('login-password').fill('Hello@123')
-
-    await page.getByRole('button', {name: 'Sign In'}).click()
+    
 
     await expect(page.getByTestId('nav-basic-elements')).toBeVisible()
 
