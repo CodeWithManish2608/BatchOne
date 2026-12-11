@@ -9,5 +9,8 @@ interface person{
 
 const personDetails: person={
         name: 'john',
-        phone:14686
+        phone:14686,
+        age:55
 }
+
+export{}
