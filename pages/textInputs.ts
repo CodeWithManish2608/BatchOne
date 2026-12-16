@@ -1,17 +1,20 @@
 import{Page}from '@playwright/test'
 import{faker}from '@faker-js/faker'
-export class tepagetInput{
+import{helper}from '../utils/ulHelper'
+
+export class textInput{
     constructor(private page:Page){}
 
     async formfilling()
     {
-        //tepaget-inputs-section
             const page = this.page
+            const help = new helper(page)
+        
             const firstName = page.locator("//input[@id='first-name']")
-            const lastName =  page.getByPlaceholder('Enter your last name').fill('Test123')
-            const email =  page.getByTestId('email').fill('John@test1234.com')
-            const Password = page.getByTestId('password').fill('Hello@12345')
-            const feedBack = page.locator('#feedback').fill('ALL GOOD')
+            const lastName =  page.getByPlaceholder('Enter your last name')
+            const email =  page.getByTestId('email')
+            const Password = page.getByTestId('password')
+            const feedBack = page.locator('#feedback')
             const submitBtn = page.getByTestId('text-inputs-section').getByTestId('submit-btn')
             
             const firstnameInput = faker.person.firstName()
@@ -20,13 +23,16 @@ export class tepagetInput{
             const passowrdInput = faker.internet.password()
             const feedbackInput = faker.finance.accountName()
 
-            await firstName.fill(firstnameInput)
+           
+            await help.write(firstName,firstnameInput)
+            await help.write(lastName, lastnameInput)
+            await help.write(email, emailInput)
+            await help.write(Password,passowrdInput)
+            await help.write(feedBack,feedbackInput)
             
-            
-            
-            await submitBtn.click()
-
-            console.log(`I have clicked on submit button ${submitBtn} Form Submitted `)
+            await help.click(submitBtn)
+            await help.TakeScreenshot("FormSubmitted1")
+            console.log('I have clicked on submit button form Submitted ')
             
     }
 }

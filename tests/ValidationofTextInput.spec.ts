@@ -1,13 +1,9 @@
-import{test, expect}from '@playwright/test'
-import{login}from '../pages/login'
+import{testcase}from '../fixtures/auth'
 import{textInput}from '../pages/textInputs'
 
-test('Validation of table', async({page})=>{
+testcase('Validation of table', async({auth})=>{
 
-    const x = new login(page)
-    await x.doLogin()
-
-    const a= new textInput(page)
+    const a= new textInput(auth)
     await a.formfilling()
 
 })
