@@ -3,6 +3,12 @@ import{Page, BrowserContext, expect}from '@playwright/test'
 export class windows{
     constructor(private page: Page){}
 
+    //page/auth -  parent window page.locator/auth.locator
+    //newWindow - newWindow.locator
+    //newTab - newTab.locator
+
+
+
     async newWindow1(context: BrowserContext)
     {
         const [newWindow] = await Promise.all([
@@ -26,9 +32,13 @@ export class windows{
         await newTab.close()
     }
 
-    async navigateToEcom()
+      async dragtodrop()
     {
-        await this.page.getByTestId('nav-ecommerce').click()
+        await this.page.locator('#nav-advanced-elements').click()
+        const source = this.page.getByTestId('drag-source')
+        const target = this.page.getByLabel('Drop target area')
+
+        await source.dragTo(target)
     }
 
     async multiWindows(context: BrowserContext)
