@@ -1,0 +1,181 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: randomCSV.spec.ts >> Verifying the drag and drop validation
+- Location: tests/randomCSV.spec.ts:7:1
+
+# Error details
+
+```
+Test timeout of 30000ms exceeded.
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - navigation [ref=e3]:
+    - generic [ref=e4]:
+      - link "HomePage" [ref=e5] [cursor=pointer]:
+        - /url: /
+      - generic [ref=e9]:
+        - link "Basic Elements" [ref=e10] [cursor=pointer]:
+          - /url: /basic-elements
+        - link "Advanced Elements" [ref=e11] [cursor=pointer]:
+          - /url: /advanced
+        - link "E-Commerce" [ref=e12] [cursor=pointer]:
+          - /url: /ecommerce
+        - link "YouTube" [ref=e13] [cursor=pointer]:
+          - /url: https://www.youtube.com/@BcomWalaEngineer
+        - button "Logout" [ref=e17] [cursor=pointer]
+  - main [ref=e22]:
+    - generic [ref=e23]:
+      - generic [ref=e24]:
+        - heading "Basic Elements" [level=1] [ref=e25]
+        - paragraph [ref=e26]: Practice automation testing with fundamental HTML form elements and interactions.
+      - generic [ref=e27]:
+        - heading "Text Inputs" [level=2] [ref=e28]
+        - generic [ref=e31]:
+          - generic [ref=e32]:
+            - generic [ref=e33]:
+              - generic [ref=e34]: First Name
+              - textbox "First Name" [ref=e35]:
+                - /placeholder: Enter your first name
+                - text: Priya
+            - generic [ref=e36]:
+              - generic [ref=e37]: Last Name
+              - textbox "Last Name" [ref=e38]:
+                - /placeholder: Enter your last name
+                - text: Shah
+          - generic [ref=e39]:
+            - generic [ref=e40]:
+              - generic [ref=e41]: Email
+              - textbox "Email" [ref=e42]:
+                - /placeholder: Enter your email
+                - text: priya@gmail.com
+            - generic [ref=e43]:
+              - generic [ref=e44]: Password
+              - textbox "Password" [ref=e45]:
+                - /placeholder: Enter your password
+                - text: Priya@123
+          - generic [ref=e46]:
+            - generic [ref=e47]: Feedback
+            - textbox "Feedback" [ref=e48]:
+              - /placeholder: Enter your feedback here...
+              - text: Excellent service
+          - button "Submit Details" [active] [ref=e49] [cursor=pointer]: Submit
+        - generic [ref=e50]: details saved successfully
+      - generic [ref=e51]:
+        - heading "Buttons" [level=2] [ref=e52]
+        - generic [ref=e59]:
+          - button "Submit" [ref=e60] [cursor=pointer]
+          - button "Save" [ref=e61] [cursor=pointer]
+          - button "Reset" [ref=e62] [cursor=pointer]
+          - button "Disabled Button" [disabled] [ref=e63]
+      - generic [ref=e64]:
+        - heading "Radio Buttons" [level=2] [ref=e65]
+        - radiogroup "Gender selection" [ref=e68]:
+          - generic [ref=e69] [cursor=pointer]:
+            - radio "Male" [ref=e70]
+            - text: Male
+          - generic [ref=e71] [cursor=pointer]:
+            - radio "Female" [ref=e72]
+            - text: Female
+          - generic [ref=e73] [cursor=pointer]:
+            - radio "Other" [ref=e74]
+            - text: Other
+      - generic [ref=e75]:
+        - heading "Checkboxes" [level=2] [ref=e76]
+        - group "Checkbox options" [ref=e80]:
+          - generic [ref=e81] [cursor=pointer]:
+            - checkbox "Terms and Conditions" [ref=e82]
+            - text: Terms and Conditions
+          - generic [ref=e83] [cursor=pointer]:
+            - checkbox "Newsletter Subscription" [ref=e84]
+            - text: Newsletter Subscription
+          - generic [ref=e85] [cursor=pointer]:
+            - checkbox "Product Updates" [ref=e86]
+            - text: Product Updates
+      - generic [ref=e87]:
+        - heading "Dropdowns" [level=2] [ref=e88]
+        - generic [ref=e91]:
+          - generic [ref=e92]: Select Country
+          - combobox "Select Country" [ref=e93] [cursor=pointer]:
+            - option "-- Select a country --" [selected]
+            - option "India"
+            - option "USA"
+            - option "Canada"
+            - option "Germany"
+        - generic [ref=e94]:
+          - generic [ref=e95]: Select Skills
+          - combobox "Select Skills" [ref=e97] [cursor=pointer]:
+            - generic [ref=e98]: Select skills...
+        - generic [ref=e99]:
+          - generic [ref=e100]: Search Framework
+          - textbox "Search Framework" [ref=e102]:
+            - /placeholder: Type to search frameworks...
+      - generic [ref=e103]:
+        - heading "Date Controls" [level=2] [ref=e104]
+        - generic [ref=e107]:
+          - generic [ref=e108]:
+            - generic [ref=e109]: Date Picker
+            - textbox "Date Picker" [ref=e110]
+          - generic [ref=e111]:
+            - generic [ref=e112]: Time Picker
+            - textbox "Time Picker" [ref=e113]
+        - heading "Date Range" [level=3] [ref=e114]
+        - generic [ref=e115]:
+          - generic [ref=e116]:
+            - generic [ref=e117]: Start Date
+            - textbox "Start Date" [ref=e118]
+          - generic [ref=e119]:
+            - generic [ref=e120]: End Date
+            - textbox "End Date" [ref=e121]
+      - generic [ref=e122]:
+        - heading "Validation Section" [level=2] [ref=e123]
+        - generic [ref=e127]:
+          - generic [ref=e128]:
+            - generic [ref=e129]: Required Field
+            - textbox "Required Field" [ref=e130]:
+              - /placeholder: This field is required
+          - generic [ref=e131]:
+            - generic [ref=e132]: Email Validation
+            - textbox "Email Validation" [ref=e133]:
+              - /placeholder: Enter a valid email
+          - button "Validate" [ref=e134] [cursor=pointer]
+      - generic [ref=e135]:
+        - heading "Links" [level=2] [ref=e136]
+        - generic [ref=e140]:
+          - link "Normal Link" [ref=e141] [cursor=pointer]:
+            - /url: "#normal-link"
+          - link "External Link to Playwright Docs" [ref=e142] [cursor=pointer]:
+            - /url: https://playwright.dev
+            - text: External Link (Playwright Docs)
+      - generic [ref=e143]:
+        - heading "Navigation Tabs" [level=2] [ref=e144]
+        - tablist "Navigation Tabs" [ref=e148]:
+          - tab "Profile" [selected] [ref=e149] [cursor=pointer]
+          - tab "Settings" [ref=e150] [cursor=pointer]
+          - tab "Reports" [ref=e151] [cursor=pointer]
+        - tabpanel "Profile" [ref=e152]:
+          - paragraph [ref=e153]: User profile information will be displayed here.
+      - generic [ref=e154]:
+        - heading "Hover Area" [level=2] [ref=e155]
+        - generic "Hover Area" [ref=e159] [cursor=pointer]: Hover over me
+      - generic [ref=e160]:
+        - heading "Double Click Button" [level=2] [ref=e161]
+        - button "Double Click Me" [ref=e164] [cursor=pointer]
+      - generic [ref=e165]:
+        - heading "Right Click Area" [level=2] [ref=e166]
+        - generic "Right Click Area" [ref=e170]: Right click in this area
+  - contentinfo [ref=e171]:
+    - generic [ref=e172]:
+      - paragraph [ref=e173]: QA Automation Playground — Built for learning automation testing
+      - paragraph [ref=e174]: Made with for the QA Community
+      - paragraph [ref=e177]: Buy Coffee for Manish (@BcomWalaEngineer)
+```

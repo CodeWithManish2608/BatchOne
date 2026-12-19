@@ -12,11 +12,12 @@
 // const filteredData = numbers.filter(x => x > 30)
 // console.log(filteredData)
 
-// const details = [{ename: 'Manish',salary: 5}, {ename: 'vishwas',salary:10}]
+// const details = [{ename: 'Manish',salary: 5}, 
+//     {ename: 'vishwas',salary:10}]
 // const result = details.filter(x => x.salary >7)
 // console.log(result)
 
-//Find-first item return 
-const numbers = [10,20,30,40,50]
-const result = numbers.find(x => x>30)
-console.log(result)
+// //Find-first item return 
+// const numbers = [10,20,30,40,50]
+// const result = numbers.find(x => x>30)
+// console.log(result)
